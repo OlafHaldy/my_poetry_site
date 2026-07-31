@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Портал | Олаф Халди</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=EB+Garamond:ital@0;1&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+    body.page-portal {
+        background: #1A1619;
+    }
+    .portal-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+        flex-wrap: wrap;
+        min-height: 70vh;
+        padding: 40px 20px;
+    }
+    .portal-card {
+        width: 320px;
+        text-align: center;
+        transition: transform 0.3s ease;
+    }
+    .portal-card:hover {
+        transform: translateY(-10px);
+    }
+    .portal-link {
+        display: block;
+        cursor: pointer;
+    }
+    .portal-image {
+        width: 100%;
+        height: auto;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        border: 1px solid #4A2E2B;
+        transition: 0.3s;
+    }
+    .portal-link:hover .portal-image {
+        box-shadow: 0 0 25px rgba(166, 124, 82, 0.4);
+        border-color: #A67C52;
+        animation: pulse 0.3s ease;
+    }
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.02); }
+        100% { transform: scale(1); }
+    }
+    .portal-title {
+        font-family: 'Cinema Decorative', 'Cormorant Garamond', serif;
+        font-size: 22px;
+        color: #C2A87D;
+        margin: 20px 0 10px;
+        letter-spacing: 1px;
+    }
+    .portal-desc {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 14px;
+        color: #9A9285;
+    }
+    h1 {
+        text-align: center;
+        font-family: 'Cinema Decorative', 'Cormorant Garamond', serif;
+        font-size: 48px;
+        color: #C2A87D;
+        margin: 40px 0 20px;
+        letter-spacing: 2px;
+    }
+    .sub {
+        text-align: center;
+        color: #9A9285;
+        font-family: 'Montserrat', sans-serif;
+        margin-bottom: 40px;
+    }
+    .page-portal .content {
+        background-image: url('../images/fon-portal.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-color: rgba(15, 13, 16, 0.55);
+        background-blend-mode: multiply;
+    }
+    @media (max-width: 700px) {
+        .portal-container {
+            gap: 40px;
+        }
+        .portal-card {
+            width: 260px;
+        }
+        h1 {
+            font-size: 32px;
+        }
+    }
+</style>
+</head>
+<body class="page-portal">
+
+<div class="sidebar">
+    <div class="logo">Олаф Халди</div>
+    <ul>
+        <li><a href="../index.html">Главная</a></li>
+        <li><a href="../poems.html">Стихи</a></li>
+        <li><a href="../diary.html">Дневник</a></li>
+        <li><a href="../figures.html">Осмысление фигур</a></li>
+        <li><a href="../about.html">Автор</a></li>
+        <li><a href="../files.html">Библиотека</a></li>
+       <li><a href="analysis/portal.html">Портал</a></li>
+        <li><a href="oracle/index.html">Оракул</a></li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>🔮 Портал</h1>
+    <div class="sub">Куда сегодня?</div>
+
+    <div class="portal-container">
+        <!-- Портал 1: Ритм (ведёт в Живую лабораторию) -->
+        <div class="portal-card">
+            <a href="lab.html" class="portal-link">
+                <img src="../images/portal-ritm.png" alt="Портал ритма" class="portal-image">
+            </a>
+            <div class="portal-title">🎵 Здесь творят ритм</div>
+            <div class="portal-desc">Анализ ударений, партитура, метрика</div>
+        </div>
+
+        <!-- Портал 2: Смыслы (ведёт в Оракул заданий) -->
+        <div class="portal-card">
+            <a href="oracle-lab.html" class="portal-link">
+                <img src="../images/portal-smysl.png" alt="Портал смыслов" class="portal-image">
+            </a>
+            <div class="portal-title">📖 Здесь ищут новые смыслы</div>
+            <div class="portal-desc">Генератор поэтических заданий</div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

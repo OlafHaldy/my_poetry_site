@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Оракул заданий | Олаф Халди</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=EB+Garamond:ital@0;1&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body.page-oracle {
+            background: #1A1619;
+        }
+        .oracle-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .scroll {
+            background: #FDF8F0;
+            background-image: radial-gradient(circle at 25% 40%, rgba(210, 180, 140, 0.15) 2%, transparent 2.5%);
+            background-size: 20px 20px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5), inset 0 0 20px rgba(0,0,0,0.05);
+            padding: 30px;
+            margin: 30px 0;
+            border-left: 2px solid #C2A87D;
+            border-right: 2px solid #C2A87D;
+            transition: all 0.4s ease;
+        }
+        .assignment-text {
+            font-family: 'EB Garamond', serif;
+            font-size: 24px;
+            line-height: 1.5;
+            color: #2C2820;
+            margin: 20px 0;
+        }
+        .assignment-detail {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            color: #A67C52;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(166,124,82,0.3);
+        }
+        .assignment-note {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 13px;
+            color: #6A5A4A;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        .oracle-btn {
+            background: #A67C52;
+            color: #1A1619;
+            border: none;
+            padding: 12px 32px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 40px;
+            transition: 0.2s;
+            margin-top: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        .oracle-btn:hover {
+            background: #C2A87D;
+            transform: scale(1.02);
+        }
+        .page-oracle .content {
+            background-image: url('../images/fon-oracle.jpg');
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-color: rgba(15, 13, 16, 0.7);
+            background-blend-mode: multiply;
+        }
+        @media (max-width: 700px) {
+            .assignment-text { font-size: 18px; }
+            .scroll { padding: 20px; }
+        }
+    </style>
+</head>
+<body class="page-oracle">
+<div class="sidebar">
+    <div class="logo">Олаф Халди</div>
+    <ul>
+        <li><a href="../index.html">Главная</a></li>
+        <li><a href="../poems.html">Стихи</a></li>
+        <li><a href="../diary.html">Дневник</a></li>
+        <li><a href="../figures.html">Осмысление фигур</a></li>
+        <li><a href="../about.html">Автор</a></li>
+        <li><a href="../files.html">Библиотека</a></li>
+        <li><a href="analysis/portal.html">Портал</a></li>
+        <li><a href="oracle/index.html">Оракул</a></li>
+    </ul>
+</div>
+<div class="content">
+    <div class="oracle-container">
+        <h1>🔮 Оракул заданий</h1>
+        <div class="scroll" id="scroll">
+            <div class="assignment-text" id="assignmentText">
+                Нажми на кнопку, чтобы получить задание.
+            </div>
+            <div class="assignment-detail" id="assignmentDetail"></div>
+            <div class="assignment-note" id="assignmentNote"></div>
+        </div>
+        <button class="oracle-btn" id="newTaskBtn">📜 Испросить задание</button>
+    </div>
+</div>
+
+<script>
+    // --------------------------------------------------------------
+    // 1. ПРИЁМЫ ПОЭТИКИ (37)
+    // --------------------------------------------------------------
+    const figures = [
+        { name: "Эпитет", desc: "Образное определение, подчёркивающее характерный признак." },
+        { name: "Сравнение", desc: "Уподобление одного объекта другому с помощью союзов 'как', 'словно', 'будто' или творительного падежа." },
+        { name: "Метафора", desc: "Скрытое сравнение, перенос названия с одного предмета на другой по сходству." },
+        { name: "Олицетворение", desc: "Приписывание неживому предмету или явлению свойств живого существа." },
+        { name: "Гипербола", desc: "Художественное преувеличение." },
+        { name: "Литота", desc: "Художественное преуменьшение." },
+        { name: "Метонимия", desc: "Замена слова на основе пространственной, временной или причинной связи." },
+        { name: "Синекдоха", desc: "Часть вместо целого, единственное число вместо множественного (или наоборот)." },
+        { name: "Перифраз", desc: "Описательный оборот вместо прямого названия." },
+        { name: "Ирония", desc: "Употребление слова в противоположном, насмешливом смысле." },
+        { name: "Аллегория", desc: "Отвлечённая идея, представленная через конкретный образ-символ." },
+        { name: "Оксюморон", desc: "Сочетание логически несовместимых понятий." },
+        { name: "Гротеск", desc: "Нарушение границ правдоподобия, причудливое смешение фантастики и реальности." },
+        { name: "Антономазия", desc: "Замена имени нарицательного собственным (или наоборот)." },
+        { name: "Эвфемизм", desc: "Смягчающая замена резкого слова." },
+        { name: "Дисфемизм", desc: "Намеренно грубая замена нейтрального слова." },
+        { name: "Катахреза", desc: "Соединение двух семантически противоречивых слов." },
+        { name: "Эналлага", desc: "Перенос определения с одного слова на соседнее. Пример: «слепая стена» (вместо «слепой человек у стены»). У Вергилия: «Ibant obscuri sola sub nocte per umbram» — «Тёмные шли под одинокой ночью через тень»." },
+        { name: "Просопопея", desc: "Отвлечённое понятие как живое действующее лицо." },
+        { name: "Астеизм", desc: "Вежливая насмешка, похвала в форме упрёка." },
+        { name: "Символ", desc: "Многозначный образ, стоящий за рядом смыслов." },
+        { name: "Парадокс", desc: "Неожиданное суждение, расходящееся с общепринятым." },
+        { name: "Анафора", desc: "Повторение слов в начале строк, строф или фраз." },
+        { name: "Эпифора", desc: "Повторение слов в конце смежных строк или фраз." },
+        { name: "Синтаксический параллелизм", desc: "Одинаковое синтаксическое построение соседних предложений." },
+        { name: "Градация", desc: "Нагнетание или ослабление смыслов и эмоций." },
+        { name: "Многосоюзие", desc: "Намеренное увеличение количества союзов." },
+        { name: "Бессоюзие", desc: "Намеренный пропуск союзов." },
+        { name: "Эллипсис", desc: "Опущение слова, легко восстанавливаемого из контекста." },
+        { name: "Умолчание", desc: "Намеренный обрыв фразы для додумывания читателем." },
+        { name: "Инверсия", desc: "Нарушение обычного порядка слов." },
+        { name: "Антитеза", desc: "Противопоставление контрастных понятий или образов." },
+        { name: "Риторический вопрос", desc: "Утверждение в форме вопроса, не требующее ответа." },
+        { name: "Риторическое обращение", desc: "Подчёркнутое обращение к кому-либо или чему-либо." },
+        { name: "Аллитерация", desc: "Повтор одинаковых согласных звуков." },
+        { name: "Ассонанс", desc: "Повтор одинаковых гласных звуков." },
+        { name: "Звукоподражание", desc: "Слова, звучание которых имитирует звуки природы." }
+    ];
+
+    // --------------------------------------------------------------
+    // 2. СТИХОТВОРНЫЕ РАЗМЕРЫ И СИСТЕМЫ (с пояснениями)
+    // --------------------------------------------------------------
+    const meters = [
+        { name: "Ямб", desc: "Двусложная стопа с ударением на втором слоге: _ /" },
+        { name: "Хорей", desc: "Двусложная стопа с ударением на первом слоге: / _" },
+        { name: "Спондей", desc: "Стопа из двух ударных слогов: / /. Не самостоятельный размер, используется как замена внутри ямба или хорея." },
+        { name: "Пиррихий", desc: "Стопа из двух безударных слогов: _ _. Не самостоятельный размер, используется как замена внутри ямба или хорея." },
+        { name: "Дактиль", desc: "Трёхсложная стопа с ударением на первом слоге: / _ _" },
+        { name: "Амфибрахий", desc: "Трёхсложная стопа с ударением на втором слоге: _ / _" },
+        { name: "Анапест", desc: "Трёхсложная стопа с ударением на третьем слоге: _ _ /" },
+        { name: "Пеон I", desc: "Четырёхсложная стопа: / _ _ _. Не самостоятельный размер, используется как ритмическая фигура." },
+        { name: "Пеон II", desc: "Четырёхсложная стопа: _ / _ _. Не самостоятельный размер, используется как ритмическая фигура." },
+        { name: "Пеон III", desc: "Четырёхсложная стопа: _ _ / _. Не самостоятельный размер, используется как ритмическая фигура." },
+        { name: "Пеон IV", desc: "Четырёхсложная стопа: _ _ _ /. Не самостоятельный размер, используется как ритмическая фигура." },
+        { name: "Хориямб", desc: "Четырёхсложная стопа: / _ _ /. Не самостоятельный размер, используется как ритмическая фигура в античной поэзии." },
+        { name: "Антиспаст", desc: "Четырёхсложная стопа: _ / / _. Не самостоятельный размер, ритмическая фигура внутри ямба или хорея." },
+        { name: "Гекзаметр", desc: "Античный размер: 6 стоп (дактили и спондеи), обязательная цезура." },
+        { name: "Пентаметр", desc: "Пятистопный размер с цезурой, используется в элегическом дистихе." },
+        { name: "Элегический дистих", desc: "Двустишие: гекзаметр + пентаметр." },
+        { name: "Сапфическая строфа", desc: "Логаэдический размер (3 × адоний). Античная строфа." },
+        { name: "Алкеева строфа", desc: "Логаэдический размер, 4 строки. Античная строфа." },
+        { name: "Адоний", desc: "Пятисложная стопа: / _ _ / /. Используется как заключительная строка в сапфической строфе." },
+        { name: "Силлабическая система", desc: "Фиксированное число слогов в строке (французская, итальянская, японская поэзия)." },
+        { name: "Тоническая система", desc: "Фиксированное число ударений (древнегерманская поэзия)." },
+        { name: "Силлабо-тоническая система", desc: "Фиксированы и слоги, и ударения (українська,русская, немецкая, английская поэзия)." },
+        { name: "Дольник", desc: "Число ударений фиксировано, безударных — 1–2 между ними." },
+        { name: "Тактовик", desc: "Число ударений фиксировано, безударных — 1–3 между ними." },
+        { name: "Акцентный стих", desc: "Фиксировано только число ударений в строке." },
+        { name: "Спрунг ритм", desc: "Система Хопкинса: стопа всегда начинается с ударного слога." },
+        { name: "Верлибр", desc: "Свободный стих: нет регулярного метра и фиксированной стопы." },
+        { name: "Белый стих", desc: "Регулярный метр (чаще ямб) без рифмы." },
+        { name: "Хайку", desc: "Трёхстишие 5-7-5 слогов (японская поэзия)." },
+        { name: "Танка", desc: "Пятистишие 5-7-5-7-7 слогов." },
+        { name: "Дохмий", desc: "Пятисложная стопа: _ / / _ /. Использовался в греческой трагедии для передачи сильных эмоций." }
+    ];
+
+    function getRandomTask() {
+        const randomFigure = figures[Math.floor(Math.random() * figures.length)];
+        const randomMeter = meters[Math.floor(Math.random() * meters.length)];
+        return { figure: randomFigure, meter: randomMeter };
+    }
+
+    function displayTask() {
+        const task = getRandomTask();
+        const assignmentText = document.getElementById('assignmentText');
+        const assignmentDetail = document.getElementById('assignmentDetail');
+        const assignmentNote = document.getElementById('assignmentNote');
+        
+        assignmentText.innerHTML = `Напиши строки в размере <strong>«${task.meter.name}»</strong>, используя приём <strong>«${task.figure.name}»</strong>.`;
+        assignmentDetail.innerHTML = `<strong>${task.figure.name}:</strong> ${task.figure.desc}<br><br>
+                                       <strong>${task.meter.name}:</strong> ${task.meter.desc}`;
+        
+        // Если это несамостоятельный размер — добавляем примечание
+        const nonStandalone = ["Спондей", "Пиррихий", "Пеон I", "Пеон II", "Пеон III", "Пеон IV", "Хориямб", "Антиспаст", "Дохмий", "Адоний"];
+        if (nonStandalone.includes(task.meter.name)) {
+            assignmentNote.innerHTML = `⚠️ Примечание: «${task.meter.name}» — не самостоятельный размер, а ритмическая фигура (вставная стопа) внутри стиха, написанного ямбом, хореем или другим основным размером. Для выполнения задания выбери основной размер и используй эту фигуру как усложнение ритма.`;
+        } else {
+            assignmentNote.innerHTML = '';
+        }
+    }
+
+    document.getElementById('newTaskBtn').addEventListener('click', displayTask);
+    
+    displayTask();
+</script>
+</body>
+</html>

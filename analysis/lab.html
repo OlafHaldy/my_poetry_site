@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Живая Лаборатория | Олаф Халди</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=EB+Garamond:ital@0;1&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Дополнительные стили для лаборатории */
+        .mode-switch {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #4A2E2B;
+            padding-bottom: 10px;
+        }
+        .mode-btn {
+            background: none;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            color: #9A9285;
+            cursor: pointer;
+            padding: 8px 16px;
+            transition: 0.2s;
+            border-radius: 30px;
+        }
+        .mode-btn.active {
+            background: #A67C52;
+            color: #1A1619;
+        }
+        .mode-btn:hover:not(.active) {
+            color: #D4AF37;
+        }
+        textarea {
+            width: 100%;
+            max-width: 800px;
+            padding: 15px;
+            background: #0F0D10;
+            border: 1px solid #4A2E2B;
+            color: #D6D1C4;
+            font-family: 'EB Garamond', serif;
+            font-size: 18px;
+            line-height: 1.5;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        button {
+            background: #A67C52;
+            color: #0F0D10;
+            border: none;
+            padding: 8px 20px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: 0.2s;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+        button:hover {
+            background: #C2A87D;
+        }
+        .instruction {
+            background: #0F0D10;
+            border-left: 3px solid #A67C52;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+        }
+        .warning {
+            background: rgba(231, 76, 60, 0.15);
+            border-left: 3px solid #E74C3C;
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .line-card {
+            background: rgba(15, 13, 16, 0.6);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #A67C52;
+        }
+        .line-text {
+            font-family: 'EB Garamond', serif;
+            font-size: 18px;
+            color: #D6D1C4;
+            margin-bottom: 10px;
+        }
+        .meter-badge {
+            display: inline-block;
+            background: #A67C52;
+            color: #1A1619;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 8px;
+        }
+        .syllable-count {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            color: #A67C52;
+            margin-bottom: 8px;
+        }
+        .rhythm-scheme {
+            font-family: 'Courier New', monospace;
+            font-size: 18px;
+            letter-spacing: 2px;
+            color: #A67C52;
+            background: #0F0D10;
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        .analysis-summary {
+            background: rgba(166, 124, 82, 0.15);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+        }
+        .legend {
+            display: flex;
+            gap: 20px;
+            margin: 15px 0;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            align-items: center;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .legend-symbol {
+            font-family: 'Courier New', monospace;
+            font-size: 18px;
+            font-weight: bold;
+            background: #0F0D10;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        .dev-note {
+            background: rgba(166, 124, 82, 0.1);
+            border: 1px solid #4A2E2B;
+            border-radius: 8px;
+            padding: 12px 20px;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 13px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .flex-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .vowel-panel {
+            margin: 10px 0;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .vowel-btn {
+            background: #2A2A2A;
+            color: #D4AF37;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.1s;
+        }
+        .vowel-btn.selected {
+            background: #E74C3C;
+            color: white;
+        }
+        .vowel-btn:hover {
+            background: #A67C52;
+            color: #1A1619;
+        }
+        .btn-success {
+            background: #A67C52;
+            color: #1A1619;
+            border: none;
+            padding: 6px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .btn-danger {
+            background: #4A2E2B;
+            color: #D6D1C4;
+            border: none;
+            padding: 6px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            margin-left: 10px;
+        }
+        .btn-danger:hover {
+            background: #E74C3C;
+            color: white;
+        }
+        @media (max-width: 700px) {
+            .legend { flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body class="page-lab">
+<div class="sidebar">
+    <div class="logo">Олаф Халди</div>
+    <ul>
+        <li><a href="../index.html">Главная</a></li>
+        <li><a href="../poems.html">Стихи</a></li>
+        <li><a href="../diary.html">Дневник</a></li>
+        <li><a href="../figures.html">Осмысление фигур</a></li>
+        <li><a href="../about.html">Автор</a></li>
+        <li><a href="../files.html">Библиотека</a></li>
+           <li><a href="analysis/portal.html">Портал</a></li>
+        <li><a href="oracle/index.html">Оракул</a></li>
+    </ul>
+</div>
+<div class="content">
+    <h1>🔮 Лаборатория</h1>
+    
+    <div class="mode-switch">
+        <button id="modeLivingBtn" class="mode-btn active">🎵 Живая лаборатория</button>
+        <button id="ModeSyllableBtn" class="mode-btn">🔢 Силаботоника</button>
+    </div>
+    
+    <div id="livingModePanel">
+        <div class="warning">
+            ⚠️ <strong>Важно для точности:</strong><br>
+            Копирование текста может внести скрытые символы.<br>
+            <strong>Рекомендуется набирать текст вручную</strong>.
+        </div>
+        
+        <div class="instruction">
+            🧠 <strong>Как это работает</strong><br>
+            1️⃣ Вставьте строку стиха (русскую или украинскую).<br>
+            2️⃣ Нажмите <strong>«Разобрать»</strong> — программа подсветит незнакомые слова.<br>
+            3️⃣ Выберите ударение для незнакомых слов или для эклитик.<br>
+            4️⃣ Нажмите <strong>«Построить партитуру»</strong> — схема и размер готова.
+        </div>
+        
+        <div class="legend">
+            <div class="legend-item"><span class="legend-symbol">/</span> — ударный слог</div>
+            <div class="legend-item"><span class="legend-symbol">_</span> — безударный слог</div>
+            <div class="legend-item"><span style="background:#E74C3C; width:20px; height:20px; display:inline-block; border-radius:4px;"></span> — выбранное ударение</div>
+        </div>
+        
+        <textarea id="poemInput" rows="6" placeholder="Вставьте строку стиха..."></textarea>
+        <div class="flex-row">
+            <button id="splitBtn">📖 Разобрать</button>
+            <button id="buildBtn" class="btn-success">🔮 Построить партитуру</button>
+            <button id="clearDictBtn" class="btn-danger">🗑️ Очистить словарь</button>
+            <a href="https://easypronunciation.com/ru/add-stress-marks-to-russian-text" target="_blank" class="external-link">Ударения.рус</a>
+            <a href="https://slovnyk.ua/nagolos.php" target="_blank" class="external-link">Словник.ua</a>
+        </div>
+        <div id="livingResult"></div>
+    </div>
+    
+    <div id="syllableModePanel" style="display: none;">
+        <div class="instruction">
+            🔢 <strong>Силаботоника</strong><br>
+            Простой подсчёт количества слогов (гласных) в тексте. Без ударений, без словарей.
+        </div>
+        <textarea id="syllableInput" rows="6" placeholder="Вставьте текст для подсчёта слогов..."></textarea>
+        <div class="flex-row">
+            <button id="syllableCountBtn">📊 Подсчитать слоги</button>
+        </div>
+        <div id="syllableResult"></div>
+    </div>
+    
+    <div class="dev-note">
+        🧪 Два режима: «Живая лаборатория» — партитура с обучением, «Силаботоника» — быстрый подсчёт слогов.<br>
+        Кнопка «Очистить словарь» работает только в первом режиме.
+    </div>
+</div>
+
+<script>
+// ========== ОБЩИЕ ПЕРЕМЕННЫЕ ==========
+let currentMode = 'living';
+
+document.getElementById('modeLivingBtn').addEventListener('click', () => {
+    currentMode = 'living';
+    document.getElementById('modeLivingBtn').classList.add('active');
+    document.getElementById('ModeSyllableBtn').classList.remove('active');
+    document.getElementById('livingModePanel').style.display = 'block';
+    document.getElementById('syllableModePanel').style.display = 'none';
+});
+document.getElementById('ModeSyllableBtn').addEventListener('click', () => {
+    currentMode = 'syllable';
+    document.getElementById('ModeSyllableBtn').classList.add('active');
+    document.getElementById('modeLivingBtn').classList.remove('active');
+    document.getElementById('livingModePanel').style.display = 'none';
+    document.getElementById('syllableModePanel').style.display = 'block';
+});
+
+function countSyllablesSimple(text) {
+    const ukrVowels = new Set('аеєиіїоуюя');
+    let count = 0;
+    for (let ch of text.toLowerCase()) {
+        if (ukrVowels.has(ch)) count++;
+    }
+    return count;
+}
+
+document.getElementById('syllableCountBtn').addEventListener('click', () => {
+    const input = document.getElementById('syllableInput').value;
+    const out = document.getElementById('syllableResult');
+    if (!input.trim()) {
+        out.innerHTML = '<p style="color: #A67C52;">❌ Введите текст.</p>';
+        return;
+    }
+    
+    const lines = input.split(/\r?\n/);
+    let html = '<div class="analysis-results">';
+    let total = 0;
+    let lineCount = 0;
+    
+    for (let line of lines) {
+        if (!line.trim()) continue;
+        const syllables = countSyllablesSimple(line);
+        total += syllables;
+        lineCount++;
+        html += `
+            <div class="line-card">
+                <div class="line-text">📜 ${line}</div>
+                <div class="syllable-count">Слогов: <strong>${syllables}</strong></div>
+            </div>
+        `;
+    }
+    
+    const avg = lineCount ? (total / lineCount).toFixed(1) : 0;
+    html += `<div class="analysis-summary">📊 Строк: ${lineCount} | Всего слогов: ${total} | Средняя длина: ${avg} сл.</div>`;
+    out.innerHTML = html;
+});
+
+// ========== ЖИВАЯ ЛАБОРАТОРИЯ ==========
+const clitics = new Set([
+    'я', 'ты', 'он', 'она', 'оно', 'мы', 'вы', 'они',
+    'меня', 'тебя', 'его', 'её', 'ей', 'им', 'ими', 'нас', 'вас',
+    'мне', 'тебе', 'себе', 'нам', 'вам',
+    'и', 'а', 'но', 'да', 'или', 'либо', 'же', 'бы', 'б',
+    'ли', 'не', 'ни', 'то', 'вот', 'ведь', 'вон', 'вот',
+    'ну', 'в', 'на', 'за', 'под', 'над', 'без', 'до', 'у', 'о', 'об', 'с', 'к',
+    'по', 'про', 'через', 'между', 'сквозь',
+    'типа', 'словно', 'будто', 'как', 'так', 'ещё', 'уже', 'вдруг'
+]);
+
+let exceptionClitics = {};
+if (localStorage.getItem('exceptionClitics')) {
+    exceptionClitics = JSON.parse(localStorage.getItem('exceptionClitics'));
+}
+
+function saveExceptionClitic(word, stressed) {
+    const key = word.toLowerCase().replace(/[̀́]/g, '');
+    exceptionClitics[key] = stressed;
+    localStorage.setItem('exceptionClitics', JSON.stringify(exceptionClitics));
+}
+
+function isUkrainian(text) {
+    return /[їєґі]/i.test(text);
+}
+
+function sanitizeText(text) {
+    return text.replace(/\u00A0/g, ' ')
+               .replace(/\u200B/g, '')
+               .replace(/[\u2000-\u200F]/g, ' ')
+               .replace(/[\u2028-\u202F]/g, ' ')
+               .replace(/[\r\n]+/g, '\n')
+               .replace(/[ \t]+/g, ' ')
+               .trim();
+}
+
+function fixMisplacedStress(text) {
+    let result = '';
+    for (let i = 0; i < text.length; i++) {
+        if (text[i] === '́') {
+            let found = -1;
+            for (let j = i - 1; j >= 0; j--) {
+                if ('аеєиіїоуюяaeiou'.includes(text[j].toLowerCase())) {
+                    found = j;
+                    break;
+                }
+            }
+            if (found !== -1) {
+                result = result.slice(0, found) + text[found] + '́' + result.slice(found);
+                continue;
+            }
+        }
+        result += text[i];
+    }
+    return result;
+}
+
+const vowelsRu = new Set('аеёиоуыэюя');
+const vowelsUa = new Set('аеєиіїоуюя');
+
+let stressDictRu = {
+    'белые': 'бе́лые', 'крылья': 'кры́лья', 'зеленая': 'зелёная',
+    'фея': 'фе́я', 'морфий': 'мо́рфий', 'исполина': 'испо́лина',
+    'притяжение': 'притяже́ние', 'сладостью': 'сла́достью'
+};
+
+let stressDictUa = {
+    'ніч': 'ніч', 'прозора': 'прозо́ра', 'неначе': 'нена́че', 'вода': 'вода́'
+};
+
+if (localStorage.getItem('myStressDictRu')) {
+    Object.assign(stressDictRu, JSON.parse(localStorage.getItem('myStressDictRu')));
+}
+if (localStorage.getItem('myStressDictUa')) {
+    Object.assign(stressDictUa, JSON.parse(localStorage.getItem('myStressDictUa')));
+}
+
+function saveWord(word, stressed, isUa) {
+    const key = word.toLowerCase().replace(/[̀́]/g, '');
+    if (isUa) {
+        stressDictUa[key] = stressed;
+        localStorage.setItem('myStressDictUa', JSON.stringify(stressDictUa));
+    } else {
+        stressDictRu[key] = stressed;
+        localStorage.setItem('myStressDictRu', JSON.stringify(stressDictRu));
+    }
+}
+
+function clearDictionary() {
+    if (confirm('Очистить все выученные ударения и исключения для эклитик? Базовый словарь останется.')) {
+        localStorage.removeItem('myStressDictRu');
+        localStorage.removeItem('myStressDictUa');
+        localStorage.removeItem('exceptionClitics');
+        stressDictRu = {
+            'белые': 'бе́лые', 'крылья': 'кры́лья', 'зеленая': 'зелёная',
+            'фея': 'фе́я', 'морфий': 'мо́рфий', 'исполина': 'испо́лина',
+            'притяжение': 'притяже́ние', 'сладостью': 'сла́достью'
+        };
+        stressDictUa = {
+            'ніч': 'ніч', 'прозора': 'прозо́ра', 'неначе': 'нена́че', 'вода': 'вода́'
+        };
+        exceptionClitics = {};
+        alert('Словарь очищен.');
+        location.reload();
+    }
+}
+
+function norm(word) {
+    return word.toLowerCase().replace(/[̀́]/g, '');
+}
+
+function applyStressFromDict(line, isUa) {
+    const tokens = line.match(/[а-яА-ЯёЁїєґі]+|[^а-яА-ЯёЁїєґі]+/g) || [];
+    const dict = isUa ? stressDictUa : stressDictRu;
+    return tokens.map(token => {
+        const key = norm(token);
+        if (exceptionClitics[key]) {
+            let stressed = exceptionClitics[key];
+            if (token[0] === token[0].toUpperCase()) {
+                stressed = stressed.charAt(0).toUpperCase() + stressed.slice(1);
+            }
+            return stressed;
+        }
+        if (dict[key]) {
+            let stressed = dict[key];
+            if (token[0] === token[0].toUpperCase()) {
+                stressed = stressed.charAt(0).toUpperCase() + stressed.slice(1);
+            }
+            return stressed;
+        }
+        return token;
+    }).join('');
+}
+
+let currentLineObj = { original: '', processed: false, isUa: false };
+let currentSelections = new Map();
+
+function splitTextIntoLines(text) {
+    let lines = [];
+    let current = '';
+    for (let i = 0; i < text.length; i++) {
+        current += text[i];
+        if (text[i].match(/[.!?;…]/)) {
+            lines.push(current.trim());
+            current = '';
+        }
+    }
+    if (current.trim()) lines.push(current.trim());
+    return lines.join('\n');
+}
+
+function detectMeter(scheme) {
+    const clean = scheme.replace(/[^_\/]/g, '');
+    if (clean.length === 0) return { meter: 'не определено', feet: 0 };
+    
+    let possible = [];
+    
+    let iambCount = 0;
+    for (let i = 0; i < clean.length - 1; i += 2) {
+        if (clean[i] === '_' && clean[i+1] === '/') iambCount++;
+    }
+    if (iambCount > 0 && clean.length / 2 <= iambCount + 1) {
+        possible.push({ meter: 'ямб', feet: Math.floor(clean.length / 2), score: iambCount });
+    }
+    
+    let trocheeCount = 0;
+    for (let i = 0; i < clean.length - 1; i += 2) {
+        if (clean[i] === '/' && clean[i+1] === '_') trocheeCount++;
+    }
+    if (trocheeCount > 0 && clean.length / 2 <= trocheeCount + 1) {
+        possible.push({ meter: 'хорей', feet: Math.floor(clean.length / 2), score: trocheeCount });
+    }
+    
+    let dactylCount = 0;
+    for (let i = 0; i < clean.length - 2; i += 3) {
+        if (clean[i] === '/' && clean[i+1] === '_' && clean[i+2] === '_') dactylCount++;
+    }
+    if (dactylCount > 0 && clean.length / 3 <= dactylCount + 1) {
+        possible.push({ meter: 'дактиль', feet: Math.floor(clean.length / 3), score: dactylCount });
+    }
+    
+    let amphibrachCount = 0;
+    for (let i = 0; i < clean.length - 2; i += 3) {
+        if (clean[i] === '_' && clean[i+1] === '/' && clean[i+2] === '_') amphibrachCount++;
+    }
+    if (amphibrachCount > 0 && clean.length / 3 <= amphibrachCount + 1) {
+        possible.push({ meter: 'амфибрахий', feet: Math.floor(clean.length / 3), score: amphibrachCount });
+    }
+    
+    let anapestCount = 0;
+    for (let i = 0; i < clean.length - 2; i += 3) {
+        if (clean[i] === '_' && clean[i+1] === '_' && clean[i+2] === '/') anapestCount++;
+    }
+    if (anapestCount > 0 && clean.length / 3 <= anapestCount + 1) {
+        possible.push({ meter: 'анапест', feet: Math.floor(clean.length / 3), score: anapestCount });
+    }
+    
+    if (possible.length === 0) return { meter: 'не определено', feet: 0 };
+    possible.sort((a, b) => b.score - a.score);
+    const best = possible[0];
+    return { meter: best.meter, feet: best.feet };
+}
+
+function findUnknownWordsInLine(line, isUa) {
+    const words = line.match(/[а-яА-ЯёЁїєґі]+/g) || [];
+    const toLearn = [];
+    const dict = isUa ? stressDictUa : stressDictRu;
+    for (let w of words) {
+        const clean = norm(w);
+        if (exceptionClitics[clean]) continue;
+        if (!dict[clean] && !clitics.has(clean)) {
+            toLearn.push(clean);
+        }
+    }
+    return [...new Set(toLearn)];
+}
+
+function splitIntoSyllables(word, isUa) {
+    const vowels = isUa ? vowelsUa : vowelsRu;
+    const syllables = [];
+    let current = '';
+    for (let ch of word) {
+        current += ch;
+        if (vowels.has(ch.toLowerCase())) {
+            syllables.push(current);
+            current = '';
+        }
+    }
+    if (current) {
+        if (syllables.length === 0) syllables.push(current);
+        else syllables[syllables.length - 1] += current;
+    }
+    return syllables;
+}
+
+function findStressedSyllable(word) {
+    for (let i = 0; i < word.length; i++) {
+        if (word[i] === '́') {
+            let cnt = 0;
+            for (let j = 0; j < i; j++) {
+                const ch = word[j].toLowerCase();
+                if (vowelsRu.has(ch) || vowelsUa.has(ch)) cnt++;
+            }
+            return cnt;
+        }
+    }
+    for (let i = 0; i < word.length; i++) {
+        if (word[i].toLowerCase() === 'ё') {
+            let cnt = 0;
+            for (let j = 0; j < i; j++) {
+                const ch = word[j].toLowerCase();
+                if (vowelsRu.has(ch) || vowelsUa.has(ch)) cnt++;
+            }
+            return cnt;
+        }
+    }
+    return -1;
+}
+
+function getRhythm(line, isUa) {
+    const words = line.split(/\s+/);
+    const result = [];
+    for (let w of words) {
+        const clean = w.replace(/[.,!?;:()"«»—-]/g, '');
+        if (!clean) continue;
+        
+        const isException = exceptionClitics[clean.toLowerCase()];
+        const isClitic = clitics.has(clean.toLowerCase());
+        
+        let syllables = splitIntoSyllables(clean, isUa);
+        let stressIdx = -1;
+        
+        if (isException) {
+            const stressedWord = isException;
+            stressIdx = findStressedSyllable(stressedWord);
+            syllables = splitIntoSyllables(stressedWord.replace(/́/g, ''), isUa);
+        } else if (!isClitic) {
+            stressIdx = findStressedSyllable(clean);
+        }
+        
+        const wordScheme = [];
+        for (let i = 0; i < syllables.length; i++) {
+            wordScheme.push(i === stressIdx ? '/' : '_');
+        }
+        result.push(wordScheme.join(''));
+    }
+    return result.join(' | ');
+}
+
+function countSyllablesLiving(text, isUa) {
+    const vowels = isUa ? vowelsUa : vowelsRu;
+    let cnt = 0;
+    for (let ch of text) if (vowels.has(ch.toLowerCase())) cnt++;
+    return cnt;
+}
+
+function renderLine() {
+    const container = document.getElementById('livingResult');
+    container.innerHTML = '';
+    
+    const linesToShow = currentLineObj.original.split(/\r?\n/);
+    
+    for (let singleLine of linesToShow) {
+        if (!singleLine.trim()) continue;
+        
+        const toLearn = findUnknownWordsInLine(singleLine, currentLineObj.isUa);
+        const withStress = applyStressFromDict(singleLine, currentLineObj.isUa);
+        const sylCount = countSyllablesLiving(withStress, currentLineObj.isUa);
+        const rhythm = getRhythm(withStress, currentLineObj.isUa);
+        const { meter, feet } = detectMeter(rhythm);
+        const meterText = meter !== 'не определено' ? `${feet}-стопный ${meter}` : 'размер не определен';
+        
+        const card = document.createElement('div');
+        card.className = 'line-card';
+        card.innerHTML = `
+            <div class="line-text">📜 ${withStress}</div>
+            <div class="syllable-count">Слогов: ${sylCount}</div>
+            <div class="rhythm-scheme">${rhythm}</div>
+            <div class="meter-badge">🎵 ${meterText}</div>
+        `;
+        
+        if (toLearn.length && !currentLineObj.processed) {
+            const panel = document.createElement('div');
+            panel.className = 'vowel-panel';
+            const vowels = currentLineObj.isUa ? vowelsUa : vowelsRu;
+            
+            toLearn.forEach(word => {
+                const letters = word.split('');
+                const wordDiv = document.createElement('div');
+                wordDiv.style.display = 'flex';
+                wordDiv.style.alignItems = 'center';
+                wordDiv.style.gap = '8px';
+                wordDiv.style.marginRight = '20px';
+                wordDiv.innerHTML = `<span style="font-family:monospace;color:#D6D1C4;">${word}:</span>`;
+                
+                letters.forEach((ch, pos) => {
+                    if (vowels.has(ch)) {
+                        const btn = document.createElement('button');
+                        btn.textContent = ch;
+                        btn.className = 'vowel-btn';
+                        if (currentSelections.get(word) === pos) btn.classList.add('selected');
+                        btn.onclick = () => {
+                            currentSelections.set(word, pos);
+                            renderLine();
+                        };
+                        wordDiv.appendChild(btn);
+                    }
+                });
+                panel.appendChild(wordDiv);
+            });
+            card.appendChild(panel);
+        }
+        
+        container.appendChild(card);
+    }
+}
+
+document.getElementById('splitBtn').addEventListener('click', () => {
+    let raw = document.getElementById('poemInput').value;
+    let cleaned = sanitizeText(raw);
+    if (!cleaned) return;
+    
+    cleaned = splitTextIntoLines(cleaned);
+    cleaned = fixMisplacedStress(cleaned);
+    const ua = isUkrainian(cleaned);
+    currentLineObj = { original: cleaned, processed: false, isUa: ua };
+    currentSelections.clear();
+    renderLine();
+});
+
+function buildScheme() {
+    if (!currentLineObj.original) {
+        alert('Сначала введите строку и нажмите «Разобрать»');
+        return;
+    }
+    for (let [word, pos] of currentSelections.entries()) {
+        const stressed = word.slice(0, pos) + '́' + word.slice(pos);
+        saveWord(word, stressed, currentLineObj.isUa);
+    }
+    currentLineObj.processed = true;
+    renderLine();
+}
+
+document.getElementById('buildBtn').addEventListener('click', buildScheme);
+document.getElementById('clearDictBtn').addEventListener('click', clearDictionary);
+</script>
+</body>
+</html>

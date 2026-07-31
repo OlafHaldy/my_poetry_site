@@ -1,0 +1,2074 @@
+{
+  "августовский": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "автограф": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "агент": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "агентство": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "агрессия": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "агрономия": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "адекватный": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "алкоголь": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "алфавит": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "аналог": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "анатом": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "анестезия": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "аноним": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "апартаментыи": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "апартаменты": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "апартеид": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "апостроф": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "аргумент": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "арест": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "аристократия": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "асимметрия": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "атлассобрание": {
+    "syllables": 6,
+    "stress": 1
+  },
+  "атласткань": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "аферанеафёра": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "аэропортыипмн": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "базироваться": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "баловать": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "балованный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "балую": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "балуясь": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "бантыимпмнч": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "бармен": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "баржаибаржа": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "безудержный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "безумолку": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "бензопровод": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "бескорыстный": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "благовест": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "бледный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнбледны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "ибледны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "близкий": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнблизки": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "иблизки": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "бодрый": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнбодры": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "ибодры": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "бомбардировать": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "бородувинпедч": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "боязнь": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "бралабралась": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "бредовой": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "ибредовый": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "бронязакрепление": {
+    "syllables": 7,
+    "stress": 1
+  },
+  "бронязащитная": {
+    "syllables": 6,
+    "stress": 2
+  },
+  "бунгало": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "буржуазия": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "бухгалтеровродп": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "бытиенебытиё": {
+    "syllables": 7,
+    "stress": 3
+  },
+  "верование": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "вероисповедание": {
+    "syllables": 8,
+    "stress": 5
+  },
+  "ветеринария": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "видениеспособностьвидеть": {
+    "syllables": 9,
+    "stress": 1
+  },
+  "видениепризрак": {
+    "syllables": 6,
+    "stress": 2
+  },
+  "вклинитьивклинить": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "втридорога": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "выговоры": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "высокопоставленный": {
+    "syllables": 7,
+    "stress": 5
+  },
+  "высокопроизводительный": {
+    "syllables": 9,
+    "stress": 7
+  },
+  "газированный": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "газопровод": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "гарантированный": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "гастрономия": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "гегемония": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "генезис": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "гербовый": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "гладильный": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "глубокоуважаемый": {
+    "syllables": 8,
+    "stress": 6
+  },
+  "годный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнгодны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "игодны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "голодный": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "мнголодны": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "иголодны": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "гордиевузел": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "гофрированный": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "гофрировать": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "гражданство": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "гренки": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "грешный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнгрешны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "игрешны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "грузный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнгрузны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "игрузны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "грустный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнгрустны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "игрустны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "группировать": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "гусеница": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "давнишний": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "двоюродный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "демократия": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "деспот": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "деспотия": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "дефис": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "диалог": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "диоптрия": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "диспансер": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "длинный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мндлинные": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "стихидлинны": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "идлинны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "рукавадлинны": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "добыча": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "договор": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "мндоговоры": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "дозвониться": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "документ": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "доллар": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "донельзя": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "досуг": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "досыта": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "дремота": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "дружный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мндружны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "идружны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "дурной": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "мндурны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "идурны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "духовник": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "дымопровод": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "евангелие": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "евнух": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "егерь": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "единство": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "ельник": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "еретик": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "жалюзи": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "железка": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "жестоко": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "жестяной": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "житиенежитиё": {
+    "syllables": 7,
+    "stress": 3
+  },
+  "забеленный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "забронировать": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "завидно": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "завсегдатай": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "заговор": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "задолго": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "закупорить": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "занятойчеловек": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "занятыйдом": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "запасной": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "изапасный": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "запершись": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "заржаветь": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "изаржаветь": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "незаселенный": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "заточенный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "звонить": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "звонишь": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "злоба": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "зонтзонта": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "зубчатый": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "знамениенебесное": {
+    "syllables": 8,
+    "stress": 1
+  },
+  "значимость": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "значимый": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "иероглиф": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "избалованный": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "избаловать": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "избранник": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "избранный": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "издавна": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "изобретение": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "изредка": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "иллюстрированный": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "импорт": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "импульс": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "иначеииначе": {
+    "syllables": 7,
+    "stress": 1
+  },
+  "индустрия": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "инженеры": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "инструкторы": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "инструмент": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "информировать": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "искра": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "искристыйи": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "искристый": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "искритьсяи": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "искриться": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "исповедание": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "исподволь": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "исстари": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "истекшийне": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "истерия": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "исчерпать": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "камбала": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "каталогнекаталог": {
+    "syllables": 7,
+    "stress": 3
+  },
+  "каучук": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "квартал": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "квашение": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "кетаикета": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "километр": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "кинематография": {
+    "syllables": 7,
+    "stress": 5
+  },
+  "кирзаикирза": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "кичиться": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "кладбище": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "кладоваяне": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "кладовая": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "клала": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "клеить": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "кожух": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "коклюшнекоклюш": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "колледжиколледж": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "колосс": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "комбайнер": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "компрометировать": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "компаспроф": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "компас": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "констатировать": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "короткиймн": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "коротки": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "икоротки": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "корысть": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "костьвкости": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "костюмированный": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "крапива": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "красивеене": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "красивее": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "кремень": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "кружащий": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "уведомленный": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "крупный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнкрупны": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "икрупны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "кулинария": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "икулинария": {
+    "syllables": 6,
+    "stress": 5
+  },
+  "кухонный": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "лазер": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "лассо": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "лексикограф": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "ломота": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "ломоть": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "лубочный": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "лягушачий": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "илягушечий": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "магазин": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "мальчиковый": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "маневры": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "манящий": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "маркетинг": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "имаркетинг": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "маркировать": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "мастврокине": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "мастерски": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "медикаментне": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "медикамент": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "мельком": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "менеджмент": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "металлургияреже": {
+    "syllables": 7,
+    "stress": 4
+  },
+  "металлургия": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "мизерный": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "мокротаслизистые": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "мокротасырость": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "монолог": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "монумент": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "мытарство": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "мытарь": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "наверхненаверх": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "наговор": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "наголоостричь": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "наголодержать": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "надолгоненадолго": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "названыйбрат": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "назло": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "наискось": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "намерениене": {
+    "syllables": 6,
+    "stress": 2
+  },
+  "намерение": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "наотмашь": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "начать": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "недвижимость": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "некролог": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "ненависть": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "несессер": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "нефтепровод": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "нормировать": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "экскурс": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "эксперт": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "бюрократия": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "важный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнважнысущественны": {
+    "syllables": 6,
+    "stress": 2
+  },
+  "иважнынапыщены": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "валовой": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "ведомость": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "родмнведомостей": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "вербовщик": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "нормирование": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "обеспечение": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "необеспечение": {
+    "syllables": 7,
+    "stress": 5
+  },
+  "обесценить": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "обетованный": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "облегчение": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "облегчить": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "обобщить": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "ободритьне": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "ободрить": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "одновременно": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "иодновременно": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "одновременный": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "иодновременный": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "окнородмнокон": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "олигархия": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "опеканеопёка": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "опериться": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "опломбированный": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "опломбировать": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "оптовый": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "осведомить": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "осмысление": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "откупорить": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "отчасти": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "очистной": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "паблисити": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "памятуянепамятуя": {
+    "syllables": 9,
+    "stress": 1
+  },
+  "паралич": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "партер": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "пасквиль": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "пахота": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "первенствовать": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "переводнаякартинка": {
+    "syllables": 8,
+    "stress": 4
+  },
+  "переводнойбалл": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "переводныеэкзамены": {
+    "syllables": 9,
+    "stress": 4
+  },
+  "переводныйбланк": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "переносной": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "переносныйсмысл": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "петляипетля": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "пиццерия": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "подаритьподарю": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "подаришь": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "подбодритьнеподбодрить": {
+    "syllables": 7,
+    "stress": 3
+  },
+  "подогнутыйне": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "подогнутый": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "подростковый": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "поручни": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "посоленный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "поутру": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "похороны": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "похорон": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "напохоронах": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "почесть": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "предвосхитить": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "премирование": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "премировать": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "непремировать": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "прецедент": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "приближенныйкчемул": {
+    "syllables": 6,
+    "stress": 2
+  },
+  "приговор": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "приданое": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "призыв": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "призывнойвозраст": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "призывныйзовущий": {
+    "syllables": 6,
+    "stress": 2
+  },
+  "приноровить": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "приноровленный": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "принудить": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "принцип": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "принять": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "приобретение": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "прирост": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "проклятыйподвергшийсяпроклятию": {
+    "syllables": 11,
+    "stress": 1
+  },
+  "проклятый": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "простыня": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "родмнпростынь": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "ипростыней": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "процент": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "псевдоним": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "пуловер": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "путепровод": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "раджаираджа": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "радушный": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "развитойребенок": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "развитыйвумственном": {
+    "syllables": 6,
+    "stress": 1
+  },
+  "развитыйраскрученный": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "разминуться": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "разогнутыйнеразогнутый": {
+    "syllables": 9,
+    "stress": 2
+  },
+  "ракурс": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "ракушка": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "рассредоточение": {
+    "syllables": 7,
+    "stress": 4
+  },
+  "револьвер": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "редакторы": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "рекрут": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "ремень": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "ретироваться": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "рефери": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "ржаветьиржаветь": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "рудник": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "сабо": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "сажень": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "родмнсаженией": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "нокосаясаженъв": {
+    "syllables": 6,
+    "stress": 5
+  },
+  "санитария": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "сантиметр": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "свёкланесвекла": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "симметрияи": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "сирота": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "родсиротымн": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "сироты": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "скрепленный": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "случай": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "сметливый": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "снадобье": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "соболезнование": {
+    "syllables": 7,
+    "stress": 3
+  },
+  "современный": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "согнутый": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "созвониться": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "созыв": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "солитьсолю": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "солишъ": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "средапосредам": {
+    "syllables": 5,
+    "stress": 4
+  },
+  "посредамдень": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "средствосредства": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "станковыйне": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "станковыйвовсех": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "статут": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "статуя": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "стенография": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "столярнестоляр": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "тайнаявечеря": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "таможня": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "танцовщица": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "тесныймнтесныи": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "тесны": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "тефтелиитефтели": {
+    "syllables": 7,
+    "stress": 1
+  },
+  "тигровый": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "тирания": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "толиканетолика": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "толстый": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнтолстыитолсты": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "тошнота": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "третировать": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "трубопровод": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "трудный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнтрудныитрудны": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "углубить": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "узаконенный": {
+    "syllables": 5,
+    "stress": 3
+  },
+  "украинец": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "украинский": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "умерший": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "упрочение": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "усугубить": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "факсимиле": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "фарфор": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "феерия": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "фейерверк": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "феноменифеномен": {
+    "syllables": 7,
+    "stress": 2
+  },
+  "фетиш": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "филистер": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "фланговый": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "фольга": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "формировать": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "форум": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "ханжество": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "хаос": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "характерный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "характерныйтанец": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "хлопокрастение": {
+    "syllables": 6,
+    "stress": 1
+  },
+  "хлопокудар": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "ходатайствовать": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "ходатайство": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "хозяева": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "холеный": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "холодный": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "мнхолодныи": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "холодны": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "христианин": {
+    "syllables": 4,
+    "stress": 4
+  },
+  "хронограф": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "хронометр": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "цемент": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "ценностный": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "центнер": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "цитрусовый": {
+    "syllables": 4,
+    "stress": 1
+  },
+  "цеховой": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "чабанчабана": {
+    "syllables": 5,
+    "stress": 2
+  },
+  "чардаш": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "черпать": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "чистый": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнчистыичисты": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "шассишвея": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "шевелить": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "шевелюшевелишь": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "шрифт": {
+    "syllables": 1,
+    "stress": 1
+  },
+  "мншрифтыи": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "шрифты": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "щавель": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "щеголиха": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "щегольски": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "щелочной": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "щупальцемн": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "щупалъца": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "экзальтированный": {
+    "syllables": 6,
+    "stress": 4
+  },
+  "экспертный": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "экспорт": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "экспресс": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "эмалировать": {
+    "syllables": 5,
+    "stress": 5
+  },
+  "эпиграф": {
+    "syllables": 3,
+    "stress": 2
+  },
+  "эпилог": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "эскорт": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "языковаяколбаса": {
+    "syllables": 8,
+    "stress": 3
+  },
+  "языковаясистема": {
+    "syllables": 8,
+    "stress": 4
+  },
+  "ярем": {
+    "syllables": 2,
+    "stress": 2
+  },
+  "ясный": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "мнясныиясны": {
+    "syllables": 5,
+    "stress": 1
+  },
+  "яство": {
+    "syllables": 2,
+    "stress": 1
+  },
+  "плесневеть": {
+    "syllables": 3,
+    "stress": 1
+  },
+  "побасенка": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "побеленный": {
+    "syllables": 4,
+    "stress": 2
+  },
+  "повременный": {
+    "syllables": 4,
+    "stress": 3
+  },
+  "повторитьповторю": {
+    "syllables": 6,
+    "stress": 3
+  },
+  "повторишь": {
+    "syllables": 3,
+    "stress": 3
+  },
+  "погруженный": {
+    "syllables": 4,
+    "stress": 2
+  }
+}

@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Стихи — Олаф Халди</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Comforter&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Дополнительные стили для аккордеона */
+        .cycle-header {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 15px;
+            background: rgba(15, 13, 16, 0.6);
+            border-left: 3px solid #A67C52;
+            border-radius: 8px;
+            transition: 0.2s;
+            margin-bottom: 5px;
+        }
+        .cycle-header:hover {
+            background: rgba(166, 124, 82, 0.2);
+        }
+        .cycle-header h2 {
+            margin: 0;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .cycle-icon {
+            font-size: 18px;
+            color: #A67C52;
+            transition: 0.2s;
+        }
+        .cycle-count-badge {
+            font-size: 14px;
+            color: #A67C52;
+            background: rgba(166, 124, 82, 0.2);
+            padding: 2px 8px;
+            border-radius: 20px;
+            margin-left: 12px;
+        }
+        .poem-list {
+            list-style: none;
+            padding: 10px 0 15px 25px;
+            margin: 0;
+            border-left: 1px dashed #4A2E2B;
+            margin-left: 20px;
+        }
+        .poem-list li {
+            margin: 8px 0;
+        }
+        .poem-list li a {
+            color: #B8B0A3;
+            text-decoration: none;
+            transition: 0.2s;
+            font-family: 'EB Garamond', serif;
+            font-size: 16px;
+        }
+        .poem-list li a:hover {
+            color: #D4AF37;
+            margin-left: 5px;
+        }
+        .collection-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0 15px 0;
+        }
+        .collection-line {
+            flex: 1;
+            height: 1px;
+            background: #4A2E2B;
+            opacity: 0.5;
+        }
+        .collection-title {
+            font-family: 'Cinema Decorative', 'Cormorant Garamond', serif;
+            font-size: 22px;
+            color: #C2A87D;
+            letter-spacing: 1px;
+            margin: 0;
+            white-space: nowrap;
+        }
+        .early-works-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 0 30px 0;
+            border-top: 1px solid #4A2E2B;
+            border-bottom: 1px solid #4A2E2B;
+            padding: 12px 0;
+        }
+        .divider-line {
+            flex: 1;
+            height: 1px;
+            background: #4A2E2B;
+            opacity: 0.5;
+        }
+        .divider-text {
+            font-family: 'Cinema Decorative', 'Cormorant Garamond', serif;
+            font-size: 18px;
+            letter-spacing: 2px;
+            color: #A67C52;
+            text-transform: uppercase;
+            white-space: nowrap;
+            padding: 0 15px;
+        }
+        @media (max-width: 700px) {
+            .collection-title { font-size: 16px; white-space: normal; text-align: center; }
+            .collection-header { gap: 8px; }
+            .cycle-header h2 { font-size: 16px; }
+            .divider-text { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <img src="/symbol.jpg" alt="Мистический символ" style="display: block; width: 160px; margin: 0 auto 20px auto; border-radius: 8px;">
+    <h2 class="logo">Олаф Халди</h2>
+    <ul>
+        <li><a href="/index.html">Главная</a></li>
+        <li><a href="/poems.html">Стихи</a></li>
+        <li><a href="/diary.html">Дневник</a></li>
+        <li><a href="/figures.html">Осмысление фигур</a></li>
+        <li><a href="/about.html">Автор</a></li>
+        <li><a href="/files.html">Библиотека</a></li>
+        <li><a href="/analysis/portal.html">Портал</a></li>
+        <li><a href="/oracle/index.html">Оракул</a></li>
+    </ul>
+</div>
+
+<div class="content">
+    <h1>Стихи</h1>
+   
+    <div class="poems-container">
+        
+        <!-- ЗБІРКА 1: ПЛАМЯ ГЕКАТЫ -->
+        <div class="collection-header">
+            <div class="collection-line"></div>
+            <h2 class="collection-title">📖 Пламя Гекаты</h2>
+            <div class="collection-line"></div>
+        </div>
+        <div class="cycle-wrapper">
+            <div class="cycle-header" onclick="toggleCycle(this)">
+                <h2>
+                    <span class="cycle-icon">▸</span>
+                    Пламя Гекаты
+                    <span class="cycle-count-badge">82</span>
+                </h2>
+            </div>
+            <ul class="poem-list" style="display: none;">
+                <li><a href="poems/plamya-gekati/poem_001.html">Она говорит со мной</a></li>
+                <li><a href="poems/plamya-gekati/poem_002.html">Твой голос</a></li>
+                <li><a href="poems/plamya-gekati/poem_003.html">Имя</a></li>
+                <li><a href="poems/plamya-gekati/poem_004.html">Её появление</a></li>
+                <li><a href="poems/plamya-gekati/poem_005.html">Песнь отмщения</a></li>
+                <li><a href="poems/plamya-gekati/poem_006.html">Круговорот</a></li>
+                <li><a href="poems/plamya-gekati/poem_007.html">Право надежды</a></li>
+                <li><a href="poems/plamya-gekati/poem_008.html">Дышать до забвенья</a></li>
+                <li><a href="poems/plamya-gekati/poem_009.html">Предчувствие</a></li>
+                <li><a href="poems/plamya-gekati/poem_010.html">Мирра и шафран</a></li>
+                <li><a href="poems/plamya-gekati/poem_011.html">В реке облаков</a></li>
+                <li><a href="poems/plamya-gekati/poem_012.html">Ты не голубь</a></li>
+                <li><a href="poems/plamya-gekati/poem_013.html">Ritualis</a></li>
+                <li><a href="poems/plamya-gekati/poem_014.html">Заклинание</a></li>
+                <li><a href="poems/plamya-gekati/poem_015.html">Не нужен</a></li>
+                <li><a href="poems/plamya-gekati/poem_016.html">Энотера</a></li>
+                <li><a href="poems/plamya-gekati/poem_017.html">Лжегеката</a></li>
+                <li><a href="poems/plamya-gekati/poem_018.html">Неизбежно</a></li>
+                <li><a href="poems/plamya-gekati/poem_019.html">Перекошенный дом</a></li>
+                <li><a href="poems/plamya-gekati/poem_020.html">Зеленая фея</a></li>
+                <li><a href="poems/plamya-gekati/poem_021.html">Сonscientia</a></li>
+                <li><a href="poems/plamya-gekati/poem_022.html">Раскаянье</a></li>
+                <li><a href="poems/plamya-gekati/poem_023.html">Радость Осенняя</a></li>
+                <li><a href="poems/plamya-gekati/poem_024.html">Твоим колдовством</a></li>
+                <li><a href="poems/plamya-gekati/poem_025.html">Сонет</a></li>
+                <li><a href="poems/plamya-gekati/poem_026.html">Чужая жизнь</a></li>
+                <li><a href="poems/plamya-gekati/poem_027.html">Закат</a></li>
+                <li><a href="poems/plamya-gekati/poem_028.html">Голос</a></li>
+                <li><a href="poems/plamya-gekati/poem_029.html">Confiteor</a></li>
+                <li><a href="poems/plamya-gekati/poem_030.html">Образ</a></li>
+                <li><a href="poems/plamya-gekati/poem_031.html">Пепел надежды</a></li>
+                <li><a href="poems/plamya-gekati/poem_032.html">Испытания</a></li>
+                <li><a href="poems/plamya-gekati/poem_033.html">Фамильяр</a></li>
+                <li><a href="poems/plamya-gekati/poem_034.html">Обсе́ссия</a></li>
+                <li><a href="poems/plamya-gekati/poem_035.html">Одержимость</a></li>
+                <li><a href="poems/plamya-gekati/poem_036.html">Горклый апрель</a></li>
+                <li><a href="poems/plamya-gekati/poem_037.html">Она неискренна</a></li>
+                <li><a href="poems/plamya-gekati/poem_038.html">Твоего поднебесья холод</a></li>
+                <li><a href="poems/plamya-gekati/poem_039.html">Трагикомедия</a></li>
+                <li><a href="poems/plamya-gekati/poem_040.html">Мертвое зодчество</a></li>
+                <li><a href="poems/plamya-gekati/poem_041.html">И я снова смогу дышать</a></li>
+                <li><a href="poems/plamya-gekati/poem_042.html">Муза</a></li>
+                <li><a href="poems/plamya-gekati/poem_043.html">Мятеж</a></li>
+                <li><a href="poems/plamya-gekati/poem_044.html">Саломея</a></li>
+                <li><a href="poems/plamya-gekati/poem_045.html">Незнакомы</a></li>
+                <li><a href="poems/plamya-gekati/poem_046.html">Ночь</a></li>
+                <li><a href="poems/plamya-gekati/poem_047.html">Дважды не спрашивай</a></li>
+                <li><a href="poems/plamya-gekati/poem_048.html">Азазель</a></li>
+                <li><a href="poems/plamya-gekati/poem_049.html">Я видел</a></li>
+                <li><a href="poems/plamya-gekati/poem_050.html">Чувствуешь?</a></li>
+                <li><a href="poems/plamya-gekati/poem_051.html">Нет судьбы</a></li>
+                <li><a href="poems/plamya-gekati/poem_052.html">Линялое листья</a></li>
+                <li><a href="poems/plamya-gekati/poem_053.html">Печаль небес</a></li>
+                <li><a href="poems/plamya-gekati/poem_054.html">Ошибок гидра</a></li>
+                <li><a href="poems/plamya-gekati/poem_055.html">La Belle et la Bête</a></li>
+                <li><a href="poems/plamya-gekati/poem_056.html">Глазами твоими</a></li>
+                <li><a href="poems/plamya-gekati/poem_057.html">Имени нет</a></li>
+                <li><a href="poems/plamya-gekati/poem_058.html">Яшма</a></li>
+                <li><a href="poems/plamya-gekati/poem_059.html">Мраморная пыль</a></li>
+                <li><a href="poems/plamya-gekati/poem_060.html">Старый алтарь</a></li>
+                <li><a href="poems/plamya-gekati/poem_061.html">Венок зимы</a></li>
+                <li><a href="poems/plamya-gekati/poem_062.html">Сонных туманов разлив</a></li>
+                <li><a href="poems/plamya-gekati/poem_063.html">Демон</a></li>
+                <li><a href="poems/plamya-gekati/poem_064.html">Когда химера осени поет</a></li>
+                <li><a href="poems/plamya-gekati/poem_065.html">Водной бы глади круги</a></li>
+                <li><a href="poems/plamya-gekati/poem_066.html">Игристый смех</a></li>
+                <li><a href="poems/plamya-gekati/poem_067.html">Итог</a></li>
+                <li><a href="poems/plamya-gekati/poem_068.html">Истина на дне</a></li>
+                <li><a href="poems/plamya-gekati/poem_069.html">Апатия</a></li>
+                <li><a href="poems/plamya-gekati/poem_070.html">Самообман</a></li>
+                <li><a href="poems/plamya-gekati/poem_071.html">Все, даже время, сотрется тандавой</a></li>
+                <li><a href="poems/plamya-gekati/poem_072.html">Молчи</a></li>
+                <li><a href="poems/plamya-gekati/poem_073.html">Радости свет</a></li>
+                <li><a href="poems/plamya-gekati/poem_074.html">Строчки и дни</a></li>
+                <li><a href="poems/plamya-gekati/poem_075.html">В объятьях ночи</a></li>
+                <li><a href="poems/plamya-gekati/poem_076.html">Предчувствие ностальгии</a></li>
+                <li><a href="poems/plamya-gekati/poem_077.html">Дверь в осень</a></li>
+                <li><a href="poems/plamya-gekati/poem_078.html">Клокочущий безумно океан</a></li>
+                <li><a href="poems/plamya-gekati/poem_079.html">Город</a></li>
+                <li><a href="poems/plamya-gekati/poem_080.html">Плотнее портьеру</a></li>
+                <li><a href="poems/plamya-gekati/poem_081.html">Ало-бланжевым цветом</a></li>
+                <li><a href="poems/plamya-gekati/poem_082.html">Рондель</a></li>
+            </ul>
+        </div>
+        
+        <!-- ЗБІРКА 2: СТРАСТОЦВЕТЫ -->
+        <div class="collection-header">
+            <div class="collection-line"></div>
+            <h2 class="collection-title">📖 Страстоцветы</h2>
+            <div class="collection-line"></div>
+        </div>
+        <div class="cycle-wrapper">
+            <div class="cycle-header" onclick="toggleCycle(this)">
+                <h2>
+                    <span class="cycle-icon">▸</span>
+                    Страстоцветы
+                    <span class="cycle-count-badge">19</span>
+                </h2>
+            </div>
+            <ul class="poem-list" style="display: none;">
+                <li><a href="poems/strastocvety/strast_001.html">Babyloniacus fornicaria</a></li>
+                <li><a href="poems/strastocvety/strast_002.html">Меня за то клянут</a></li>
+                 <li><a href="poems/strastocvety/strast_003.html">la quiétude</a></li>
+                <li><a href="poems/strastocvety/strast_004.html">Радость страстоцвета</a></li>
+                <li><a href="poems/strastocvety/strast_005.html">pour une mère</a></li>
+                <li><a href="poems/strastocvety/strast_006.html">Душа</a></li>
+                <li><a href="poems/strastocvety/strast_007.html">Sonnet noir</a></li>
+                <li><a href="poems/strastocvety/strast_008.html">Мрачные терцины</a></li>
+                <li><a href="poems/strastocvety/strast_009.html">Incantatores viae</a></li>
+                <li><a href="poems/strastocvety/strast_010.html">Литания</a></li>
+                <li><a href="poems/strastocvety/strast_011.html">Дыханье гиацинта</a></li>
+                <li><a href="poems/strastocvety/strast_012.html">Ответ</a></li>
+                <li><a href="poems/strastocvety/strast_013.html">Рондель</a></li>
+                <li><a href="poems/strastocvety/strast_014.html">Полынь</a></li>
+                <li><a href="poems/strastocvety/strast_015.html">Заговор</a></li>
+                <li><a href="poems/strastocvety/strast_016.html">Знаю</a></li>
+                <li><a href="poems/strastocvety/strast_017.html">Я хочу пустоты</a></li>
+                <li><a href="poems/strastocvety/strast_018.html">Ночному гостю</a></li>
+                <li><a href="poems/strastocvety/strast_019.html">Верлибр</a></li>
+            </ul>
+        </div>
+        
+        <!-- ЗБІРКА 3: УКРОЩЕННОСТЬ -->
+        <div class="collection-header">
+            <div class="collection-line"></div>
+            <h2 class="collection-title">📖 Укрощенность</h2>
+            <div class="collection-line"></div>
+        </div>
+        <div class="cycle-wrapper">
+            <div class="cycle-header" onclick="toggleCycle(this)">
+                <h2>
+                    <span class="cycle-icon">▸</span>
+                    Укрощенность
+                    <span class="cycle-count-badge">12</span>
+                </h2>
+            </div>
+            <ul class="poem-list" style="display: none;">
+                <li><a href="poems/ukrochenost/ukroch_001.html">Услышишь, узнаешь…</a></li>
+                <li><a href="poems/ukrochenost/ukroch_002.html">Признание</a></li>
+                <li><a href="poems/ukrochenost/ukroch_003.html">Верданди</a></li>
+                <li><a href="poems/ukrochenost/ukroch_004.html">Смена одеяний</a></li>
+                <li><a href="poems/ukrochenost/ukroch_005.html">Кай\Герда</a></li>
+                <li><a href="poems/ukrochenost/ukroch_006.html">Шепот</a></li>
+                <li><a href="poems/ukrochenost/ukroch_007.html">Зеркала</a></li>
+                <li><a href="poems/ukrochenost/ukroch_008.html">В плену</a></li>
+                <li><a href="poems/ukrochenost/ukroch_009.html">В бархатном платье</a></li>
+                <li><a href="poems/ukrochenost/ukroch_010.html">В Бездне Царей</a></li>
+                <li><a href="poems/ukrochenost/ukroch_011.html">Бесполезные дары</a></li>
+                <li><a href="poems/ukrochenost/ukroch_012.html">Укрощенность</a></li>
+            </ul>
+        </div>
+        
+        <!-- ЗБІРКА 3: Песни Мастеров -->
+        <div class="collection-header">
+            <div class="collection-line"></div>
+            <h2 class="collection-title">📖 Песни Мастеров</h2>
+            <div class="collection-line"></div>
+        </div>
+        <div class="cycle-wrapper">
+            <div class="cycle-header" onclick="toggleCycle(this)">
+                <h2>
+                    <span class="cycle-icon">▸</span>
+                    Песни Мастеров
+                    <span class="cycle-count-badge">17</span>
+                </h2>
+            </div>
+            <ul class="poem-list" style="display: none;">
+<li><a href="poems/masterov/master_001.html">Путь</a></li>
+                <li><a href="poems/masterov/master_002.html">Великое Деланье</a></li>
+                <li><a href="poems/masterov/master_003.html">Луксор</a></li>
+                <li><a href="poems/masterov/master_004.html">Lux triumphantes - Освобождения глас</a></li>
+                <li><a href="poems/masterov/master_005.html">Lux in carne - Грехопадение</a></li>
+                <li><a href="poems/masterov/master_006.html">Герметическая молитва</a></li>
+                <li><a href="poems/masterov/master_007.html">Стихи Мандрагоры</a></li>
+                <li><a href="poems/masterov/master_008.html">Битва</a></li>
+                <li><a href="poems/masterov/master_009.html">Ропот одержимого</a></li>
+                <li><a href="poems/masterov/master_010.html">Уговор</a></li>
+                <li><a href="poems/masterov/master_011.html">В начале Великого Вдоха</a></li>
+                <li><a href="poems/masterov/master_012.html">Варварский ветер</a></li>
+                <li><a href="poems/masterov/master_013.html">Блажная весть</a></li>
+                <li><a href="poems/masterov/master_014.html">Hipochondria</a></li>
+                <li><a href="poems/masterov/master_015.html">Д.С.</a></li>
+                <li><a href="poems/masterov/master_016.html">Соври себе</a></li>
+                <li><a href="poems/masterov/master_017.html">И даже если</a></li>
+            </ul>
+        </div>
+         <!-- ЗБІРКА 3: Влюбленный Дьявол -->
+        <div class="collection-header">
+            <div class="collection-line"></div>
+            <h2 class="collection-title">📖 Влюбленный Дьявол</h2>
+            <div class="collection-line"></div>
+        </div>
+        <div class="cycle-wrapper">
+            <div class="cycle-header" onclick="toggleCycle(this)">
+                <h2>
+                    <span class="cycle-icon">▸</span>
+                    Влюбленный Дьявол
+                    <span class="cycle-count-badge">3</span>
+                </h2>
+            </div>
+            <ul class="poem-list" style="display: none;">
+<li><a href="poems/diavol/diavol_001.html">Снедаемый огнем</a></li>
+                <li><a href="poems/diavol/diavol_002.html">Ты исчерпал все лики</a></li>
+                <li><a href="poems/diavol/diavol_003.html">Роковая невеста</a></li>
+            </ul>
+        </div>
+       <!-- ЗБІРКА 3: Пепел и Звезда -->
+        <div class="collection-header">
+            <div class="collection-line"></div>
+            <h2 class="collection-title">📖 Пепел и Звезда</h2>
+            <div class="collection-line"></div>
+        </div>
+        <div class="cycle-wrapper">
+            <div class="cycle-header" onclick="toggleCycle(this)">
+                <h2>
+                    <span class="cycle-icon">▸</span>
+                    Пепел и Звезда
+                    <span class="cycle-count-badge">14</span>
+                </h2>
+            </div>
+            <ul class="poem-list" style="display: none;">
+<li><a href="poems/pepel-zvezda/pepel_001.html">Зверь</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_002.html">Зов тирании звездной</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_003.html">Как новой кожей</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_004.html">Песком засыплю море</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_005.html">Сквозь красный дым тинктуры</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_006.html">Встречи прощальных костров</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_007.html">Аlbedo</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_008.html">Интермиссия</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_009.html">Бережно никем</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_010.html">Гладью слова</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_011.html">Смех вокруг фитиля</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_012.html">За спиной</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_013.html">Узор иглой огня</a></li>
+                <li><a href="poems/pepel-zvezda/pepel_014.html">Эпилог</a></li>
+            </ul>
+        </div>
+        <!-- РОЗДІЛЬНИК: РАННЯ ТВОРЧІСТЬ -->
+        <div class="early-works-divider">
+            <span class="divider-line"></span>
+            <span class="divider-text"> Рання творчість </span>
+            <span class="divider-line"></span>
+        </div>
+        
+        <!-- ЗБІРКА 7: ДО ТЕБЕ (украинская) -->
+        <div class="collection-header">
+            <div class="collection-line"></div>
+            <h2 class="collection-title">📖 До тебе</h2>
+            <div class="collection-line"></div>
+        </div>
+        <div class="cycle-wrapper">
+            <div class="cycle-header" onclick="toggleCycle(this)">
+                <h2>
+                    <span class="cycle-icon">▸</span>
+                    До тебе
+                    <span class="cycle-count-badge">30</span>
+                </h2>
+            </div>
+            <ul class="poem-list" style="display: none;">
+                <li><a href="poems_ua/tsya_vesna.html">Ця весна</a></li>
+                <li><a href="poems_ua/namalyuyu_tviy_obraz.html">Намалюю твій образ на склі</a></li>
+                <li><a href="poems_ua/temna_prirva.html">Темна прірва лежить перед нами</a></li>
+                <li><a href="poems_ua/vona_zryvala.html">Вона зривала первоцвіт</a></li>
+                <li><a href="poems_ua/ya_zablukav.html">Я заблукав в алхімії твоїй</a></li>
+                <li><a href="poems_ua/nebo_bile.html">Небо біле. Ти дивишся ввись</a></li>
+                <li><a href="poems_ua/chym_zmyyu_ya.html">Чим змию я не правоту?</a></li>
+                <li><a href="poems_ua/znayu_ya_bachyv.html">Знаю, я бачив весняні ночі</a></li>
+                <li><a href="poems_ua/hay_tsvite.html">Хай цвіте ромашковий луг</a></li>
+                <li><a href="poems_ua/moyiy_sestri.html">Моїй сестрі</a></li>
+                <li><a href="poems_ua/miy_svit.html">Мій світ</a></li>
+                <li><a href="poems_ua/tsey_dim.html">Цей дім, він проклятий богами</a></li>
+                <li><a href="poems_ua/svoho_trymaysya.html">Свого тримайся</a></li>
+                <li><a href="poems_ua/zal_tvoyemu.html">Зал твоєму впокориться голосу</a></li>
+                <li><a href="poems_ua/zhyttya_nenache.html">Життя неначе річка швидкоплинна</a></li>
+                <li><a href="poems_ua/z_knyzhkovyh_storinok.html">З книжкових сторінок</a></li>
+                <li><a href="poems_ua/svitanok_proganye.html">Світанок проганяє тихі ночі</a></li>
+                <li><a href="poems_ua/ne_lyubov.html">Не любов</a></li>
+                <li><a href="poems_ua/nich_prozora.html">Ніч прозора неначе вода</a></li>
+                <li><a href="poems_ua/shche_ne_zyma.html">Ще не зима</a></li>
+                <li><a href="poems_ua/yazichnyk.html">Язичник</a></li>
+                <li><a href="poems_ua/khtos_pyshe.html">Хтось пише книгу нашого життя</a></li>
+                <li><a href="poems_ua/perepyshy_zhyttya.html">Перепиши чорнилами життя</a></li>
+                <li><a href="poems_ua/pomyluvanyy_pilatom.html">Помилуваний Пілатом</a></li>
+                <li><a href="poems_ua/serpen_1574_nich.html">24 серпня 1574 (ніч)</a></li>
+                <li><a href="poems_ua/serpen_1572_vecher.html">24 серпня 1572 (вечір)</a></li>
+                <li><a href="poems_ua/karl_vi.html">Карл VI (поема)</a></li>
+                <li><a href="poems_ua/ty_odyahnesh_2009.html">2009</a></li>
+                <li><a href="poems_ua/piymaty_tin.html">Піймати ненароком тінь твою</a></li>
+                <li><a href="poems_ua/lyuby.html">Люби</a></li>
+                <li><a href="poems_ua/zhyttya_moye.html">Життя моє – бурхливий океан</a></li>
+                <li><a href="poems_ua/povernutysya_dodomu_vnochi.html">Повертатись додому вночі</a></li>
+            </ul>
+        </div>
+        
+    </div>
+</div>
+
+<script>
+    function toggleCycle(headerElement) {
+        const wrapper = headerElement.closest('.cycle-wrapper');
+        const list = wrapper.querySelector('.poem-list');
+        const icon = headerElement.querySelector('.cycle-icon');
+        
+        if (list.style.display === 'none') {
+            list.style.display = 'block';
+            icon.textContent = '▼';
+        } else {
+            list.style.display = 'none';
+            icon.textContent = '▸';
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Оракул | Олаф Халди</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=EB+Garamond:ital@0;1&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        /* --- Стили страницы Оракула (готическое оформление) --- */
+        .oracle-container {
+            max-width: 750px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px 0;
+        }
+        .mode-switch {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        .mode-btn {
+            background: none;
+            border: 2px solid #4A2E2B;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: #B8B0A3;
+            cursor: pointer;
+            padding: 10px 20px;
+            transition: 0.2s;
+            border-radius: 40px;
+        }
+        .mode-btn.active {
+            background: #A67C52;
+            border-color: #A67C52;
+            color: #1A1619;
+        }
+        .mode-btn:hover:not(.active) {
+            border-color: #A67C52;
+            color: #D4AF37;
+        }
+        .scroll-wrapper {
+            margin: 30px 0;
+            perspective: 1000px;
+            display: flex;
+            justify-content: center;
+        }
+        .scroll {
+            background: #FDF8F0;
+            background-image: radial-gradient(circle at 25% 40%, rgba(210, 180, 140, 0.15) 2%, transparent 2.5%);
+            background-size: 20px 20px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5), inset 0 0 20px rgba(0,0,0,0.05);
+            padding: 0 25px;
+            margin: 30px 0;
+            border-left: 2px solid #C2A87D;
+            border-right: 2px solid #C2A87D;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: scaleY(0);
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+        }
+        .scroll.open {
+            transform: scaleY(1);
+            opacity: 1;
+            max-height: 800px;
+            padding: 25px 25px;
+        }
+        .scroll::before, .scroll::after {
+            content: "";
+            display: block;
+            height: 12px;
+            background: linear-gradient(180deg, #8B7355 0%, #C2A87D 50%, #8B7355 100%);
+            border-radius: 20px;
+            width: 90%;
+            margin: -15px auto 15px auto;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+        .scroll::after {
+            margin: 15px auto -15px auto;
+        }
+        .scroll-inner {
+            transition: opacity 0.3s ease 0.2s;
+            opacity: 0;
+        }
+        .scroll.open .scroll-inner {
+            opacity: 1;
+        }
+        .content-text {
+            font-family: 'EB Garamond', serif;
+            font-size: 22px;
+            line-height: 1.5;
+            color: #2C2820;
+            margin: 20px 0;
+            font-weight: 500;
+            text-align: left;
+        }
+        .content-author {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            color: #A67C52;
+            letter-spacing: 1px;
+            margin-top: 20px;
+            text-align: right;
+            border-top: 1px solid rgba(166,124,82,0.3);
+            padding-top: 12px;
+            display: inline-block;
+        }
+        .oracle-btn {
+            background: #A67C52;
+            color: #1A1619;
+            border: none;
+            padding: 12px 32px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 40px;
+            transition: 0.2s;
+            margin-top: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        .oracle-btn:hover {
+            background: #C2A87D;
+            transform: scale(1.02);
+        }
+        .loading {
+            color: #9A9285;
+            font-style: italic;
+            padding: 20px;
+            text-align: center;
+        }
+        .error-message {
+            color: #E74C3C;
+            text-align: center;
+            padding: 20px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        @media (max-width: 700px) {
+            .content-text { font-size: 18px; }
+            .scroll.open { padding: 20px 15px; }
+            .scroll::before, .scroll::after { height: 8px; }
+            .mode-btn { font-size: 12px; padding: 6px 12px; }
+        }
+    </style>
+</head>
+<body>
+<div class="sidebar">
+    <div class="logo">Олаф Халди</div>
+    <ul>
+        <li><a href="/index.html">Главная</a></li>
+        <li><a href="/poems.html">Стихи</a></li>
+        <li><a href="/diary.html">Дневник</a></li>
+        <li><a href="/figures.html">Осмысление фигур</a></li>
+        <li><a href="/about.html">Автор</a></li>
+        <li><a href="/files.html">Библиотека</a></li>
+        <li><a href="/analysis/portal.html">Портал</a></li>
+        <li><a href="/oracle/index.html">Оракул</a></li>
+    </ul>
+</div>
+
+<div class="content">
+    <div class="oracle-container">
+        <h1>🔮 Оракул</h1>
+        
+        <div class="mode-switch">
+            <button id="modeWisdomBtn" class="mode-btn active">📖 Что тебе нужно знать сегодня?</button>
+            <button id="ModeLearningBtn" class="mode-btn">🎓 Это принесёт тебе пользу</button>
+        </div>
+        
+        <div class="scroll" id="scroll">
+            <div class="scroll-inner" id="contentDisplay">
+                <div class="loading">Свиток молчит... Призови оракула.</div>
+            </div>
+        </div>
+        
+        <button class="oracle-btn" id="newOracleBtn">📜 Испросить новый оракул</button>
+    </div>
+</div>
+
+<script>
+    // --- Состояние приложения ---
+    let currentMode = 'wisdom';
+    
+    // --- DOM элементы ---
+    const scrollDiv = document.getElementById('scroll');
+    const contentDisplay = document.getElementById('contentDisplay');
+    const modeWisdomBtn = document.getElementById('modeWisdomBtn');
+    const modeLearningBtn = document.getElementById('ModeLearningBtn');
+    const newOracleBtn = document.getElementById('newOracleBtn');
+
+    // --- Функция загрузки wisdom.json (Мудрость) ---
+    async function loadWisdom() {
+        try {
+            const response = await fetch('data/wisdom.json?nocache=' + Date.now());
+            if (!response.ok) {
+                throw new Error(`Ошибка HTTP: ${response.status}`);
+            }
+            const quotes = await response.json();
+            if (!quotes || quotes.length === 0) {
+                throw new Error('Файл wisdom.json пуст');
+            }
+            const randomIndex = Math.floor(Math.random() * quotes.length);
+            const quote = quotes[randomIndex];
+            return `<div class="content-text">${quote.text}</div>
+                    <div class="content-author">— ${quote.author} —</div>`;
+        } catch (error) {
+            console.error("Ошибка загрузки wisdom.json:", error);
+            return `<div class="error-message">⚠️ Свиток мудрости пока молчит. Приди позже.</div>`;
+        }
+    }
+
+    // --- Функция загрузки learning.json (Знания) ---
+    async function loadLearning() {
+        try {
+            const response = await fetch('data/learning.json?nocache=' + Date.now());
+            if (!response.ok) {
+                throw new Error(`Ошибка HTTP: ${response.status}`);
+            }
+            const terms = await response.json();
+            if (!terms || terms.length === 0) {
+                throw new Error('Файл learning.json пуст');
+            }
+            const randomIndex = Math.floor(Math.random() * terms.length);
+            const term = terms[randomIndex];
+            return `<div class="content-text">${term.text}</div>
+                    <div class="content-author">— ${term.author} —</div>`;
+        } catch (error) {
+            console.error("Ошибка загрузки learning.json:", error);
+            return `<div class="error-message">⚠️ База знаний пополняется. Зайди позже.</div>`;
+        }
+    }
+
+    // --- Основная функция, которая показывает контент ---
+    async function loadRandomContent() {
+        // 1. Закрыть свиток
+        scrollDiv.classList.remove('open');
+        // 2. Подождать, пока закроется анимация
+        await new Promise(resolve => setTimeout(resolve, 400));
+        
+        // 3. Показать "Загрузку"
+        contentDisplay.innerHTML = '<div class="loading">Взываю к оракулу...</div>';
+        
+        // 4. Загрузить данные в зависимости от выбранного режима
+        let innerHtml = '';
+        if (currentMode === 'wisdom') {
+            innerHtml = await loadWisdom();
+        } else {
+            innerHtml = await loadLearning();
+        }
+        
+        // 5. Вставить загруженный контент
+        contentDisplay.innerHTML = innerHtml;
+        
+        // 6. Развернуть свиток с новой цитатой
+        setTimeout(() => {
+            scrollDiv.classList.add('open');
+        }, 100);
+    }
+    
+    // --- Функция для переключения режима ---
+    function setMode(mode) {
+        currentMode = mode;
+        if (mode === 'wisdom') {
+            modeWisdomBtn.classList.add('active');
+            modeLearningBtn.classList.remove('active');
+        } else {
+            modeWisdomBtn.classList.remove('active');
+            modeLearningBtn.classList.add('active');
+        }
+        loadRandomContent(); // Загрузить контент для нового режима
+    }
+    
+    // --- Навешиваем обработчики на кнопки ---
+    modeWisdomBtn.addEventListener('click', () => setMode('wisdom'));
+    modeLearningBtn.addEventListener('click', () => setMode('learning'));
+    newOracleBtn.addEventListener('click', loadRandomContent);
+    
+    // --- Запускаем при загрузке страницы ---
+    loadRandomContent();
+</script>
+</body>
+</html>
